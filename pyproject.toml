@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "i3-contog"
+version = "0.1.0"
+description = "Toggle the layout of the i3 container holding the focused window"
+requires-python = ">=3.8"
+
+[project.scripts]
+i3-contog = "i3_container_toggle.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["i3_container_toggle"]
